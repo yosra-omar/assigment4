@@ -1,0 +1,24 @@
+{
+  "name": "courselearnjs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev":"node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yosra-omar/assigment-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yosra-omar/assigment-1/issues"
+  },
+  "homepage": "https://github.com/yosra-omar/assigment-1#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
